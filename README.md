@@ -214,8 +214,7 @@ Server → Client:
 
 ## 👨‍💻 Author
 
-**Chandana B**
-- GitHub: [@ChandanaB-Source](https://github.com/ChandanaB-Source)
+**Naveenkumar C U**
 
 ---
 
